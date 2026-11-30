@@ -1,8 +1,8 @@
 {
   "status": "success",
   "schemaVersion": "1.0.0",
-  "timestamp": 1794790807731,
-  "generatedAt": "2026-11-16T01:00:07.731971Z",
+  "timestamp": 1796000410562,
+  "generatedAt": "2026-11-30T01:00:10.562024Z",
   "stationId": "S01",
   "stationName": "崇明东滩",
   "eaafId": "EAAF002",
@@ -12,22 +12,22 @@
     "series": "monthly_previous_complete",
     "series_end": "2026-10",
     "ring": "rolling_composite",
-    "ring_as_of": "2026-11-05",
-    "ring_lag_days": 11
+    "ring_as_of": "2026-11-29",
+    "ring_lag_days": 1
   },
   "recentSnapshot": {
     "month": "2026-11",
     "source": "gee-sentinel2-monthly-wdpa1606",
     "quality": "observed-rolling-composite",
-    "generated_at": "2026-11-16T01:00:07.731971Z",
-    "image_count": 12,
-    "valid_pixel_count": 221325,
-    "ndvi_mean": -0.0193,
-    "ndvi_percent": -1.9,
-    "vegetation_cover_percent": 11.4,
-    "mudflat_exposure_percent": 7.5,
-    "water_cover_percent": 81.2,
-    "hsi_score": 17.5,
+    "generated_at": "2026-11-30T01:00:10.562024Z",
+    "image_count": 19,
+    "valid_pixel_count": 220466,
+    "ndvi_mean": -0.0183,
+    "ndvi_percent": -1.8,
+    "vegetation_cover_percent": 10.3,
+    "mudflat_exposure_percent": 1.5,
+    "water_cover_percent": 88.2,
+    "hsi_score": 16.6,
     "hsi_level": "poor",
     "hsi_label": "较差 · 生境承载力偏低",
     "formula_version": "wetland-hsi-v1",
@@ -38,330 +38,19 @@
       "hsi": "deterministic generic wetland indicator",
       "aoi": "wdpa_1606_multipart_polygons"
     },
-    "as_of": "2026-11-05",
+    "as_of": "2026-11-29",
     "window_days": 16,
     "aoi_policy": "wdpa_1606_multipart_polygons",
     "reduce_scale_m": 20,
     "ring_quality": {
-      "window_start": "2026-10-21",
-      "window_end": "2026-11-05",
-      "lag_days": 11,
+      "window_start": "2026-11-14",
+      "window_end": "2026-11-29",
+      "lag_days": 1,
       "max_lookback_days": 14,
       "cloud_threshold_pct": 60.0,
-      "image_count": 12,
-      "valid_pixel_count": 221325,
-      "skipped_windows": [
-        {
-          "as_of": "2026-11-15",
-          "reason": "not_all_clear",
-          "detail": {
-            "S04": {
-              "valid": 0,
-              "image_count": 0,
-              "reason": "no-scenes"
-            },
-            "S01": {
-              "valid": 1,
-              "image_count": 10,
-              "reason": null
-            },
-            "S05": {
-              "valid": 1,
-              "image_count": 15,
-              "reason": null
-            },
-            "S18": {
-              "valid": 1,
-              "image_count": 3,
-              "reason": null
-            },
-            "S09": {
-              "valid": 1,
-              "image_count": 7,
-              "reason": null
-            }
-          }
-        },
-        {
-          "as_of": "2026-11-14",
-          "reason": "not_all_clear",
-          "detail": {
-            "S04": {
-              "valid": 0,
-              "image_count": 0,
-              "reason": "no-scenes"
-            },
-            "S01": {
-              "valid": 1,
-              "image_count": 8,
-              "reason": null
-            },
-            "S05": {
-              "valid": 1,
-              "image_count": 17,
-              "reason": null
-            },
-            "S18": {
-              "valid": 1,
-              "image_count": 4,
-              "reason": null
-            },
-            "S09": {
-              "valid": 1,
-              "image_count": 6,
-              "reason": null
-            }
-          }
-        },
-        {
-          "as_of": "2026-11-13",
-          "reason": "not_all_clear",
-          "detail": {
-            "S04": {
-              "valid": 0,
-              "image_count": 0,
-              "reason": "no-scenes"
-            },
-            "S01": {
-              "valid": 1,
-              "image_count": 9,
-              "reason": null
-            },
-            "S05": {
-              "valid": 1,
-              "image_count": 15,
-              "reason": null
-            },
-            "S18": {
-              "valid": 1,
-              "image_count": 3,
-              "reason": null
-            },
-            "S09": {
-              "valid": 1,
-              "image_count": 7,
-              "reason": null
-            }
-          }
-        },
-        {
-          "as_of": "2026-11-12",
-          "reason": "not_all_clear",
-          "detail": {
-            "S04": {
-              "valid": 0,
-              "image_count": 0,
-              "reason": "no-scenes"
-            },
-            "S01": {
-              "valid": 1,
-              "image_count": 12,
-              "reason": null
-            },
-            "S05": {
-              "valid": 1,
-              "image_count": 15,
-              "reason": null
-            },
-            "S18": {
-              "valid": 1,
-              "image_count": 3,
-              "reason": null
-            },
-            "S09": {
-              "valid": 1,
-              "image_count": 8,
-              "reason": null
-            }
-          }
-        },
-        {
-          "as_of": "2026-11-11",
-          "reason": "not_all_clear",
-          "detail": {
-            "S04": {
-              "valid": 0,
-              "image_count": 0,
-              "reason": "no-scenes"
-            },
-            "S01": {
-              "valid": 1,
-              "image_count": 12,
-              "reason": null
-            },
-            "S05": {
-              "valid": 1,
-              "image_count": 20,
-              "reason": null
-            },
-            "S18": {
-              "valid": 1,
-              "image_count": 4,
-              "reason": null
-            },
-            "S09": {
-              "valid": 1,
-              "image_count": 8,
-              "reason": null
-            }
-          }
-        },
-        {
-          "as_of": "2026-11-10",
-          "reason": "not_all_clear",
-          "detail": {
-            "S04": {
-              "valid": 0,
-              "image_count": 0,
-              "reason": "no-scenes"
-            },
-            "S01": {
-              "valid": 1,
-              "image_count": 16,
-              "reason": null
-            },
-            "S05": {
-              "valid": 1,
-              "image_count": 17,
-              "reason": null
-            },
-            "S18": {
-              "valid": 1,
-              "image_count": 4,
-              "reason": null
-            },
-            "S09": {
-              "valid": 1,
-              "image_count": 8,
-              "reason": null
-            }
-          }
-        },
-        {
-          "as_of": "2026-11-09",
-          "reason": "not_all_clear",
-          "detail": {
-            "S04": {
-              "valid": 0,
-              "image_count": 0,
-              "reason": "no-scenes"
-            },
-            "S01": {
-              "valid": 1,
-              "image_count": 12,
-              "reason": null
-            },
-            "S05": {
-              "valid": 1,
-              "image_count": 19,
-              "reason": null
-            },
-            "S18": {
-              "valid": 1,
-              "image_count": 4,
-              "reason": null
-            },
-            "S09": {
-              "valid": 1,
-              "image_count": 5,
-              "reason": null
-            }
-          }
-        },
-        {
-          "as_of": "2026-11-08",
-          "reason": "not_all_clear",
-          "detail": {
-            "S04": {
-              "valid": 0,
-              "image_count": 0,
-              "reason": "no-scenes"
-            },
-            "S01": {
-              "valid": 1,
-              "image_count": 12,
-              "reason": null
-            },
-            "S05": {
-              "valid": 1,
-              "image_count": 17,
-              "reason": null
-            },
-            "S18": {
-              "valid": 1,
-              "image_count": 3,
-              "reason": null
-            },
-            "S09": {
-              "valid": 1,
-              "image_count": 7,
-              "reason": null
-            }
-          }
-        },
-        {
-          "as_of": "2026-11-07",
-          "reason": "not_all_clear",
-          "detail": {
-            "S04": {
-              "valid": 0,
-              "image_count": 0,
-              "reason": "no-scenes"
-            },
-            "S01": {
-              "valid": 1,
-              "image_count": 12,
-              "reason": null
-            },
-            "S05": {
-              "valid": 1,
-              "image_count": 17,
-              "reason": null
-            },
-            "S18": {
-              "valid": 1,
-              "image_count": 3,
-              "reason": null
-            },
-            "S09": {
-              "valid": 1,
-              "image_count": 7,
-              "reason": null
-            }
-          }
-        },
-        {
-          "as_of": "2026-11-06",
-          "reason": "not_all_clear",
-          "detail": {
-            "S04": {
-              "valid": 0,
-              "image_count": 0,
-              "reason": "no-scenes"
-            },
-            "S01": {
-              "valid": 1,
-              "image_count": 12,
-              "reason": null
-            },
-            "S05": {
-              "valid": 1,
-              "image_count": 20,
-              "reason": null
-            },
-            "S18": {
-              "valid": 1,
-              "image_count": 3,
-              "reason": null
-            },
-            "S09": {
-              "valid": 1,
-              "image_count": 7,
-              "reason": null
-            }
-          }
-        }
-      ],
+      "image_count": 19,
+      "valid_pixel_count": 220466,
+      "skipped_windows": [],
       "policy": "cohort_shared_as_of;per_station_filterBounds_median;weekly_refresh;no_neighbor_clone;no_month_as_ring",
       "cohort_stations": [
         "S04",
@@ -375,31 +64,31 @@
     }
   },
   "uiPayload": {
-    "ndvi_percent": -1.9,
+    "ndvi_percent": -1.8,
     "ndvi_label": "植被丰度偏低",
     "ndvi_delta": 6.2,
     "ndvi_delta_text": "较上月 +6.2%",
-    "ndvi_as_of": "2026-11-05",
+    "ndvi_as_of": "2026-11-29",
     "ndvi_cadence": "rolling_composite",
-    "ndvi_cadence_label": "近16日合成 · 2026-11-05",
-    "ring_lag_days": 11,
-    "ring_image_count": 12,
-    "ring_quality_note": "最近 10 天窗口无有效晴空影像（not_all_clear），环图取最近一个有观测的 16 日窗；影像 12 景",
-    "hsi_score": 17.5,
+    "ndvi_cadence_label": "近16日合成 · 2026-11-29",
+    "ring_lag_days": 1,
+    "ring_image_count": 19,
+    "ring_quality_note": "近16日晴空合成，截至 UTC 昨天；影像 19 景",
+    "hsi_score": 16.6,
     "hsi_level": "poor",
     "hsi_label": "较差 · 生境承载力偏低",
     "hsi_trend": "flat",
-    "hsi_as_of": "2026-11-05",
+    "hsi_as_of": "2026-11-29",
     "hsi_cadence": "rolling_composite",
-    "hsi_cadence_label": "近16日合成 · 2026-11-05",
+    "hsi_cadence_label": "近16日合成 · 2026-11-29",
     "hsi_formula_version": "wetland-hsi-v1",
     "hsi_formula_note": "生境适宜度指数（wetland-hsi-v1）：Sentinel-2 观测推导的确定性指标；非鸟类出现概率，非经验证的生境健康预报。",
-    "mudflat_exposure_percent": 7.5,
-    "vegetation_cover_percent": 11.4,
-    "water_cover_percent": 81.2,
+    "mudflat_exposure_percent": 1.5,
+    "vegetation_cover_percent": 10.3,
+    "water_cover_percent": 88.2,
     "data_source": "gee-sentinel2-monthly-wdpa1606",
     "data_source_label": "GEE · Sentinel-2 · WDPA 世遗界",
-    "updated_at": "2026-11-16T01:00:07.731971Z",
+    "updated_at": "2026-11-30T01:00:10.562024Z",
     "series_end_month": "2026-10",
     "series_start_month": "2023-05",
     "series_window_months": 42
@@ -419,7 +108,7 @@
     "water_cover_percent": 85.2,
     "data_source": "gee-sentinel2-monthly-wdpa1606",
     "updated_at": "2026-11-10T01:19:45.744843Z",
-    "ring_as_of": "2026-11-05",
+    "ring_as_of": "2026-11-29",
     "ring_cadence": "rolling_composite"
   },
   "chartsPayload": {
